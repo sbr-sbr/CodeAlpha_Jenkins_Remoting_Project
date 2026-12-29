@@ -1,0 +1,45 @@
+# ─────────────────────────────────────────────────────────────
+# Jenkins Plugin List (jenkins-plugin-cli format)
+# Core plugins required for remoting + JCasC
+# ─────────────────────────────────────────────────────────────
+
+# Configuration as Code
+configuration-as-code
+
+# Pipeline + Declarative
+workflow-aggregator
+pipeline-stage-view
+pipeline-graph-analysis
+blueocean
+
+# Remote agent connectivity
+jnlp-slave
+
+# Node / Label management
+matrix-project
+node-iterator-api
+label-linked-jobs
+
+# Credentials and security
+credentials
+credentials-binding
+ssh-credentials
+plain-credentials
+
+# SCM
+git
+github
+github-branch-source
+
+# Build tools
+maven-plugin
+nodejs
+
+# Notifications & UI
+build-timeout
+timestamper
+ws-cleanup
+ansicolor
+
+# Monitoring
+monitoring
